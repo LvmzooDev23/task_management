@@ -21,7 +21,7 @@ public class Task extends BaseEntity {
     private String titre;
     private String description;
     private TypeTask type;
-    private boolean statut;
+    private boolean statut = true;
     @ManyToOne
     //@JoinColumn(name = "user_id")
     private User user;
